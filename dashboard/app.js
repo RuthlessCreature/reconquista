@@ -28,6 +28,7 @@
   const todoStatus = (s) => s === 'waiting' ? '等 George' : s === 'done' ? '已完成' : s === 'open' ? '未完成' : s;
 
   // ---------- header ----------
+  if (D.incident) $('incidentBanner').hidden = false;
   $('asOf').textContent = monthDay(D.today);
   $('asOfWeekday').textContent = weekday(D.today);
   $('heroSub').textContent = `${D.reports.total} 条线索，${D.reports.stages.quoting} 条在核价，${D.reports.stages.contacting} 条等回复，${D.reports.decisionCount} 条已经成熟到能让你拍板。今天 4 家车吸厂回信，但 180W / 400ml / DDP 还没对齐。`;

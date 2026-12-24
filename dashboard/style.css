@@ -114,6 +114,17 @@ a:hover { color: var(--rust); }
 
 /* ---------- main ---------- */
 main { min-width: 0; flex: 1; padding: 45px clamp(24px, 4.3vw, 72px) 54px; max-width: 1570px; }
+.incident-banner {
+  display: flex; gap: 12px; align-items: flex-start;
+  padding: 12px 16px; margin-bottom: 23px;
+  border: 1px solid #d9a38f; border-radius: 11px;
+  background: #fff1ea; color: #653925;
+  font-size: 12px; line-height: 1.6;
+}
+.incident-banner[hidden] { display: none; }
+.incident-banner strong { color: #7a2f1c; }
+.incident-banner a { color: #7a2f1c; white-space: nowrap; }
+.incident-kicker { flex: 0 0 auto; font-family: var(--mono); font-size: 9px; letter-spacing: .04em; color: #9d3d26; border: 1px solid #d9a38f; border-radius: 4px; padding: 2px 5px; margin-top: 1px; background: #fff8f3; }
 .hero { padding-bottom: 32px; }
 .crumb { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11px; letter-spacing: .125em; text-transform: uppercase; }
 .crumb .live-dot { box-shadow: 0 0 0 3px rgba(54,107,89,.11); background: var(--moss); }
