@@ -4,3 +4,5 @@ node_modules/
 *.log
 .env
 .env.*
+.outbound-terms.txt
+.outbound-terms.local.txt

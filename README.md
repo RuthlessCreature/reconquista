@@ -42,6 +42,8 @@ npx wrangler deploy        # 部署到 ai.fhkq.best
 
 改内容，只改 `data/` 或 `dashboard/`；`public/` 是构建产物，不手改。看板用纯 HTML/CSS/JS，没有前端依赖。
 
+**发供应商邮件前：** `node scripts/check-outbound.mjs draft.txt`（会检查客户名、本机私有词）。旧事故见 [docs/incident-2026-12-24.md](docs/incident-2026-12-24.md)。
+
 ## 品牌和联系方式（硬规则）
 
 - **StayChina** → Nicole，**13923387986**
