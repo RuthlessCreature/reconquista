@@ -3,7 +3,7 @@
   "subtitle": "Pomerol × StayChina · 客户增长指挥台",
   "owner": "Yusuf",
   "decision_owner": "George",
-  "as_of": "2026-12-24T23:05:00+08:00",
+  "as_of": "2026-12-24T23:10:00+08:00",
   "source": "https://github.com/RuthlessCreature/reconquista",
   "repo_visibility": "public",
   "contact_rule": "StayChina 的业务联系人是 Nicole 13923387986；其他业务都是 Yusuf 13242694270。别把两个号码混用。",
@@ -55,13 +55,14 @@
       "tags": [
         "高热",
         "完整 RFQ",
-        "数据事故停联"
+        "数据事故停联",
+        "Olivia已回"
       ],
       "last_contact": "2026-12-23T15:39:00+08:00",
       "next_action": "全部外发暂停。先等 George 决定怎么处理供应商 RFI 带出客户品牌和目的地（12/23 7 家和 12/24 22:54 4 家低 MOQ）。暂停前不得再联系供应商或客户。",
       "next_due": "2026-12-25T09:00:00+08:00",
       "quote_status": "ON HOLD — incident",
-      "notes": "US West Coast. Detailed RFQ received 12/23: 316L stainless steel + 18K PVD only, tarnish-free, no ordinary plating or alloy. 1) women’s crystal clover tennis bracelet 6.5–7.5 in adjustable, gold/silver; 2) men’s Cuban chain 22/24 in 6/8 mm gold/silver plus matching bracelet; 3) rope chain 22/24 in 4/6 mm gold/silver. Wants 10/50/100 pricing per option, factory/product photos, material confirmation, MOQ, sample cost/lead time, bulk lead time, DDP to US West Coast incl duties/taxes, landed cost, packaging. Also asks how Pomerol charges, who pays, buyer protection, QC report contents. We replied 13:35 with no numbers and three questions (exact designs? packaging/logo? target landed price?). 7 jewellery factories emailed; no factory reply yet. 15:39 check-in was not delivery-confirmed. Due diligence note: several public MOQs are 50–200/style, so the 10-piece tier is the main risk. No customer quote. 22:59 给 3 家低 MOQ 珠宝厂发 RFI；7 家原厂的 follow-up 没发出去，等窗口空闲补。"
+      "notes": "US West Coast. Detailed RFQ received 12/23: 316L stainless steel + 18K PVD only, tarnish-free, no ordinary plating or alloy. 1) women’s crystal clover tennis bracelet 6.5–7.5 in adjustable, gold/silver; 2) men’s Cuban chain 22/24 in 6/8 mm gold/silver plus matching bracelet; 3) rope chain 22/24 in 4/6 mm gold/silver. Wants 10/50/100 pricing per option, factory/product photos, material confirmation, MOQ, sample cost/lead time, bulk lead time, DDP to US West Coast incl duties/taxes, landed cost, packaging. Also asks how Pomerol charges, who pays, buyer protection, QC report contents. We replied 13:35 with no numbers and three questions (exact designs? packaging/logo? target landed price?). 7 jewellery factories emailed; no factory reply yet. 15:39 check-in was not delivery-confirmed. Due diligence note: several public MOQs are 50–200/style, so the 10-piece tier is the main risk. No customer quote. 22:59 给 3 家低 MOQ 珠宝厂发 RFI；7 家原厂的 follow-up 没发出去，等窗口空闲补。 审计发现 Olivia 12/23 16:34 已回（316L+18K PVD、6件起、可接10/50/100、可DDP 美国西岸、有材料报告）；Jose 线停，未回。"
     },
     {
       "id": "lead-03",
@@ -946,6 +947,26 @@
       "channel": "Workspace",
       "title": "重大事故：Jose 线供应商 RFI 带出客户品牌和目的地",
       "detail": "审计 Sent 发现：12/23 发给 7 家珠宝厂的 RFI 里写了客户品牌和 DDP 目的地；12/24 22:54 发给 4 家低 MOQ 厂的同一版仍带有。已暂停 Jose 线全部外发，等 George 决定。没有客户邮箱/电话泄露。发 7 家 follow-up 时因 USER_ACTIVE 被拦住，没有发出；之后未再外发任何供应商邮件。"
+    },
+    {
+      "id": "a43",
+      "at": "2026-12-24T23:07:00+08:00",
+      "lead_id": "lead-02",
+      "lead_name": "Jose Silva",
+      "kind": "supplier",
+      "channel": "Email",
+      "title": "审计发现：Olivia 12/23 16:34 已回价，但之前漏读",
+      "detail": "Olivia / trader10 回：三款都能做 316L+18K PVD（0.5μm）；现货/常规款 6 件/款/色/码起，10/50/100 可接；样 3-5 天，现货大货 3-7 天、批量 10-15 工作日；有 ASTM A959、RoHS、REACH、CE，没单独的 EN1811 镍/铅镉；中性包装可，客户品牌 logo/包装 MOQ 500 起；可 DDP 美国西岸，要具体款式图/数量/邮编。含 5 个附件。Jose 线已停，先不回复。"
+    },
+    {
+      "id": "a44",
+      "at": "2026-12-24T23:08:00+08:00",
+      "lead_id": "lead-24",
+      "lead_name": "Valentin / Val.Gav (PokketPro)",
+      "kind": "supplier",
+      "channel": "Email",
+      "title": "审计发现：昱立 12/23 19:25 回过 DDP",
+      "detail": "昱立小杨说要先给产品图片和 UN38.3 / MSDS / 危包证 / 运输鉴定报告，才好确定报价。另一封 16:18 的 Sales Department 是转发 FYI（Yeesha/Allen），不是报价。我们 22:52 又追了一封补装箱数据，没带任何客户名；Jose 线停，车吸不涉及客户身份泄露。"
     }
   ],
   "todos": [
@@ -1197,8 +1218,8 @@
       "name": "昱立国际物流",
       "contact": "",
       "channel": "Email",
-      "status": "已发 · 没回",
-      "update": "12/23 15:35 发 DDP 粗询价。 22:58 补装箱数据再追。",
+      "status": "已回 · 要资料",
+      "update": "12/23 19:25 小杨：先给产品图、UN38.3/MSDS/危包证/运输鉴定报告，才好报价。",
       "next": "12/25 早追"
     },
     {
@@ -1214,12 +1235,12 @@
     {
       "id": "jewelry",
       "category": "首饰",
-      "name": "7 家珠宝厂（迈来/正贵/欧米/Yanluo/QiYu/Jusnova/Olivia）",
+      "name": "6 家珠宝厂（迈来/正贵/欧米/Yanluo/QiYu/Jusnova）",
       "contact": "",
       "channel": "Email",
       "status": "已发 · 没回",
-      "update": "12/23 发了 316L + 18K PVD 的 10/50/100 + DDP 询价。",
-      "next": "12/25 09:30 追"
+      "update": "12/23 发 RFI；Olivia 单独回了（见另一条）。其余 6 家没回。Jose 线暂停，不再追。",
+      "next": "等 George 的泄露事故决定"
     },
     {
       "id": "lowmoq-sent",
@@ -1230,6 +1251,16 @@
       "status": "已发 · 没回",
       "update": "22:59 已发低 MOQ RFI（4 个邮箱）。",
       "next": "等回；10 件档要书面确认"
+    },
+    {
+      "id": "olivia",
+      "category": "首饰",
+      "name": "广州 Olivia Jewelry / trader10",
+      "contact": "trader10",
+      "channel": "Email",
+      "status": "已回 · 待报价（停联）",
+      "update": "12/23 16:34 回：三款可做 316L+18K PVD；6件/款/色/码起，10/50/100 可接；样 3-5 天；DDP 美国西岸 可；有材质/RoHS/REACH/CE 附件。要款式图/数量才报准价。Jose 线已停，未回。",
+      "next": "等 George 的泄露事故决定；先不能回"
     }
   ],
   "activityDays": [
@@ -1243,10 +1274,10 @@
     },
     {
       "date": "2026-12-24",
-      "total": 18,
+      "total": 20,
       "inbound": 0,
       "outbound": 0,
-      "supplier": 12,
+      "supplier": 14,
       "internal": 3
     }
   ],
@@ -1293,9 +1324,9 @@
       "P1": 3,
       "P2": 3
     },
-    "todaysActivities": 18,
-    "supplierCount": 11,
-    "supplierReplied": 4
+    "todaysActivities": 20,
+    "supplierCount": 12,
+    "supplierReplied": 6
   },
-  "generatedAt": "2026-12-24T15:00:15.559Z"
+  "generatedAt": "2026-12-24T15:06:27.425Z"
 }

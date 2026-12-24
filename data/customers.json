@@ -31,13 +31,14 @@
     "tags": [
       "高热",
       "完整 RFQ",
-      "数据事故停联"
+      "数据事故停联",
+      "Olivia已回"
     ],
     "last_contact": "2026-12-23T15:39:00+08:00",
     "next_action": "全部外发暂停。先等 George 决定怎么处理供应商 RFI 带出客户品牌和目的地（12/23 7 家和 12/24 22:54 4 家低 MOQ）。暂停前不得再联系供应商或客户。",
     "next_due": "2026-12-25T09:00:00+08:00",
     "quote_status": "ON HOLD — incident",
-    "notes": "US West Coast. Detailed RFQ received 12/23: 316L stainless steel + 18K PVD only, tarnish-free, no ordinary plating or alloy. 1) women’s crystal clover tennis bracelet 6.5–7.5 in adjustable, gold/silver; 2) men’s Cuban chain 22/24 in 6/8 mm gold/silver plus matching bracelet; 3) rope chain 22/24 in 4/6 mm gold/silver. Wants 10/50/100 pricing per option, factory/product photos, material confirmation, MOQ, sample cost/lead time, bulk lead time, DDP to US West Coast incl duties/taxes, landed cost, packaging. Also asks how Pomerol charges, who pays, buyer protection, QC report contents. We replied 13:35 with no numbers and three questions (exact designs? packaging/logo? target landed price?). 7 jewellery factories emailed; no factory reply yet. 15:39 check-in was not delivery-confirmed. Due diligence note: several public MOQs are 50–200/style, so the 10-piece tier is the main risk. No customer quote. 22:59 给 3 家低 MOQ 珠宝厂发 RFI；7 家原厂的 follow-up 没发出去，等窗口空闲补。"
+    "notes": "US West Coast. Detailed RFQ received 12/23: 316L stainless steel + 18K PVD only, tarnish-free, no ordinary plating or alloy. 1) women’s crystal clover tennis bracelet 6.5–7.5 in adjustable, gold/silver; 2) men’s Cuban chain 22/24 in 6/8 mm gold/silver plus matching bracelet; 3) rope chain 22/24 in 4/6 mm gold/silver. Wants 10/50/100 pricing per option, factory/product photos, material confirmation, MOQ, sample cost/lead time, bulk lead time, DDP to US West Coast incl duties/taxes, landed cost, packaging. Also asks how Pomerol charges, who pays, buyer protection, QC report contents. We replied 13:35 with no numbers and three questions (exact designs? packaging/logo? target landed price?). 7 jewellery factories emailed; no factory reply yet. 15:39 check-in was not delivery-confirmed. Due diligence note: several public MOQs are 50–200/style, so the 10-piece tier is the main risk. No customer quote. 22:59 给 3 家低 MOQ 珠宝厂发 RFI；7 家原厂的 follow-up 没发出去，等窗口空闲补。 审计发现 Olivia 12/23 16:34 已回（316L+18K PVD、6件起、可接10/50/100、可DDP 美国西岸、有材料报告）；Jose 线停，未回。"
   },
   {
     "id": "lead-03",

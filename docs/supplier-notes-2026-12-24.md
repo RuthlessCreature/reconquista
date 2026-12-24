@@ -29,7 +29,8 @@
 - 3 家 DDP 货代：STU、昱立、深圳得一（12/23 15:35；James/Gotone 12/24 微信加了好友）。
 
 ## 首饰 / Jose（美国 DTC 首饰品牌）
-- 7 家已发 RFI，都没回：迈来、正贵、欧米、Yanluo、QiYu、Jusnova、Olivia。
+- **Olivia（trader10）12/23 16:34 已回**：三款都可做 316L + 18K PVD（0.5μm）；现货/常规款 6 件/款/色/码起，10/50/100 可接；样 3–5 天，现货大货 3–7 天，批量 10–15 个工作日；有 ASTM A959、RoHS、REACH、CE，没单独的 EN1811 镍释放/铅镉报告；中性包装可，定制 logo/包装 MOQ 500 起；可 DDP 美国西岸，需具体款式图/数量/邮编再报准价。**Jose 线因泄露事故停联，未回。**
+- 其余 6 家没回：迈来、正贵、欧米、Yanluo、QiYu、Jusnova。Jose 线停联，不再追。
 - 又找到 3 家低 MOQ 候选，还没发：广州 Yazhiqi、深圳 HIH、东莞 MICCI；东冠 Fuchuang 没找到邮箱。
 - 公开 MOQ 提醒：Yanluo 50/款、Jusnova DTC 50 / OEM 200、HIH RTS 10 / 轻定 50 / 特殊 100–1000。Jose 要的 10 件档只能先按现货/中性款问，不能硬答应。
 

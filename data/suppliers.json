@@ -75,8 +75,8 @@
     "name": "昱立国际物流",
     "contact": "",
     "channel": "Email",
-    "status": "已发 · 没回",
-    "update": "12/23 15:35 发 DDP 粗询价。 22:58 补装箱数据再追。",
+    "status": "已回 · 要资料",
+    "update": "12/23 19:25 小杨：先给产品图、UN38.3/MSDS/危包证/运输鉴定报告，才好报价。",
     "next": "12/25 早追"
   },
   {
@@ -92,12 +92,12 @@
   {
     "id": "jewelry",
     "category": "首饰",
-    "name": "7 家珠宝厂（迈来/正贵/欧米/Yanluo/QiYu/Jusnova/Olivia）",
+    "name": "6 家珠宝厂（迈来/正贵/欧米/Yanluo/QiYu/Jusnova）",
     "contact": "",
     "channel": "Email",
     "status": "已发 · 没回",
-    "update": "12/23 发了 316L + 18K PVD 的 10/50/100 + DDP 询价。",
-    "next": "12/25 09:30 追"
+    "update": "12/23 发 RFI；Olivia 单独回了（见另一条）。其余 6 家没回。Jose 线暂停，不再追。",
+    "next": "等 George 的泄露事故决定"
   },
   {
     "id": "lowmoq-sent",
@@ -108,5 +108,15 @@
     "status": "已发 · 没回",
     "update": "22:59 已发低 MOQ RFI（4 个邮箱）。",
     "next": "等回；10 件档要书面确认"
+  },
+  {
+    "id": "olivia",
+    "category": "首饰",
+    "name": "广州 Olivia Jewelry / trader10",
+    "contact": "trader10",
+    "channel": "Email",
+    "status": "已回 · 待报价（停联）",
+    "update": "12/23 16:34 回：三款可做 316L+18K PVD；6件/款/色/码起，10/50/100 可接；样 3-5 天；DDP 美国西岸 可；有材质/RoHS/REACH/CE 附件。要款式图/数量才报准价。Jose 线已停，未回。",
+    "next": "等 George 的泄露事故决定；先不能回"
   }
 ]

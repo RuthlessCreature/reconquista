@@ -418,5 +418,25 @@
     "channel": "Workspace",
     "title": "重大事故：Jose 线供应商 RFI 带出客户品牌和目的地",
     "detail": "审计 Sent 发现：12/23 发给 7 家珠宝厂的 RFI 里写了客户品牌和 DDP 目的地；12/24 22:54 发给 4 家低 MOQ 厂的同一版仍带有。已暂停 Jose 线全部外发，等 George 决定。没有客户邮箱/电话泄露。发 7 家 follow-up 时因 USER_ACTIVE 被拦住，没有发出；之后未再外发任何供应商邮件。"
+  },
+  {
+    "id": "a43",
+    "at": "2026-12-24T23:07:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "审计发现：Olivia 12/23 16:34 已回价，但之前漏读",
+    "detail": "Olivia / trader10 回：三款都能做 316L+18K PVD（0.5μm）；现货/常规款 6 件/款/色/码起，10/50/100 可接；样 3-5 天，现货大货 3-7 天、批量 10-15 工作日；有 ASTM A959、RoHS、REACH、CE，没单独的 EN1811 镍/铅镉；中性包装可，客户品牌 logo/包装 MOQ 500 起；可 DDP 美国西岸，要具体款式图/数量/邮编。含 5 个附件。Jose 线已停，先不回复。"
+  },
+  {
+    "id": "a44",
+    "at": "2026-12-24T23:08:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "审计发现：昱立 12/23 19:25 回过 DDP",
+    "detail": "昱立小杨说要先给产品图片和 UN38.3 / MSDS / 危包证 / 运输鉴定报告，才好确定报价。另一封 16:18 的 Sales Department 是转发 FYI（Yeesha/Allen），不是报价。我们 22:52 又追了一封补装箱数据，没带任何客户名；Jose 线停，车吸不涉及客户身份泄露。"
   }
 ]
