@@ -1,0 +1,9 @@
+name = "reconquista-dashboard"
+compatibility_date = "2026-12-24"
+workers_dev = true
+
+assets = { directory = "./public", not_found_handling = "single-page-application" }
+
+routes = [
+  { pattern = "ai.fhkq.best", custom_domain = true }
+]

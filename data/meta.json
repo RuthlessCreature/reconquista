@@ -1,0 +1,24 @@
+{
+  "title": "Reconquista",
+  "subtitle": "Pomerol × StayChina · 客户增长指挥台",
+  "owner": "Yusuf",
+  "decision_owner": "George",
+  "as_of": "2026-12-24T23:05:00+08:00",
+  "source": "https://github.com/RuthlessCreature/reconquista",
+  "repo_visibility": "public",
+  "contact_rule": "StayChina 的业务联系人是 Nicole 13923387986；其他业务都是 Yusuf 13242694270。别把两个号码混用。",
+  "privacy_note": "这是公开仓库和公开看板。这里不放个人手机号、私人邮箱、私信原文或工厂底价；带联系方式和底价的完整表在本地私有工作区。",
+  "legend": {
+    "new": "新线索",
+    "contacting": "已联系 · 待回复",
+    "quoting": "方案中 · 核价",
+    "decision": "待决策",
+    "approved": "已批准",
+    "won": "已成交",
+    "paused": "已暂停",
+    "dormant": "暂不可联系"
+  },
+  "live_url": "https://ai.fhkq.best",
+  "deploy_note": "Cloudflare Worker reconquista-dashboard，已绑定 custom domain ai.fhkq.best（22:45 上线）。",
+  "incident": "2026-12-24: customer brand/destination was included in jewelry supplier RFIs. Jose line paused. See docs/incident-2026-12-24.md."
+}

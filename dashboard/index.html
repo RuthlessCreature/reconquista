@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Reconquista · 客户增长指挥台</title>
+  <meta name="description" content="Pomerol × StayChina 的客户、对接、待办和报表。">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#overview" aria-label="Reconquista 总览">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>
+          <strong>Reconquista</strong>
+          <small>Pomerol × StayChina</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="页面分区">
+        <a href="#overview" data-nav="overview"><span>01</span> 总览</a>
+        <a href="#todos" data-nav="todos"><span>02</span> 待办 <em id="navTodoCount"></em></a>
+        <a href="#decisions" data-nav="decisions"><span>03</span> 待决策 <em id="navDecisionCount"></em></a>
+        <a href="#timeline" data-nav="timeline"><span>04</span> 今日对接</a>
+        <a href="#customers" data-nav="customers"><span>05</span> 全部客户</a>
+        <a href="#suppliers" data-nav="suppliers"><span>06</span> 供应商</a>
+        <a href="#reports" data-nav="reports"><span>07</span> 报表</a>
+      </nav>
+
+      <div class="side-note">
+        <span class="live-dot" aria-hidden="true"></span>
+        <p>公开仓库 · 脱敏版<br>手机号、邮箱、私信原文和工厂底价不在这里。</p>
+      </div>
+
+      <div class="side-links">
+        <a href="https://github.com/RuthlessCreature/reconquista" target="_blank" rel="noreferrer">GitHub 仓库 ↗</a>
+        <span id="builtAt"></span>
+      </div>
+    </aside>
+
+    <main id="main">
+      <header class="hero" id="overview">
+        <div class="crumb"><span class="live-dot"></span> <span id="asOf">2026-12-24</span> · <span id="asOfWeekday">星期四</span></div>
+        <h1>今天先推这几单。</h1>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-meta">
+          <span class="hero-tag">Yusuf 负责售前</span>
+          <span class="hero-tag">报价 / 合同 / 收款：George 拍板</span>
+          <span class="hero-tag">数据在 GitHub 同步</span>
+        </div>
+      </header>
+
+      <section class="stats-grid" aria-label="关键数字">
+        <article class="stat stat-main">
+          <div class="stat-label">全部线索</div>
+          <div class="stat-value" id="statTotal">—</div>
+          <div class="stat-foot" id="statTotalFoot"></div>
+        </article>
+        <article class="stat">
+          <div class="stat-label">今天有对接</div>
+          <div class="stat-value" id="statToday">—</div>
+          <div class="stat-foot" id="statTodayFoot"></div>
+        </article>
+        <article class="stat">
+          <div class="stat-label">待办</div>
+          <div class="stat-value" id="statTodos">—</div>
+          <div class="stat-foot" id="statTodosFoot"></div>
+        </article>
+        <article class="stat stat-warn">
+          <div class="stat-label">待你拍板</div>
+          <div class="stat-value" id="statDecision">—</div>
+          <div class="stat-foot" id="statDecisionFoot"></div>
+        </article>
+      </section>
+
+      <section class="panel" id="todos">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 / ACTION LIST</div>
+            <h2>待办事项</h2>
+            <p class="section-sub">先看 P0；没做完别往下翻。</p>
+          </div>
+          <div class="todo-summary" id="todoSummary"></div>
+        </div>
+        <div class="todo-list" id="todoList"></div>
+      </section>
+
+      <section class="panel panel-decision" id="decisions">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 / DECISION QUEUE</div>
+            <h2>等 George 拍板的单</h2>
+            <p class="section-sub">商业信息、报价和交易方案都齐了才会进这里；进来就停止追客户。</p>
+          </div>
+        </div>
+        <div id="decisionList"></div>
+      </section>
+
+      <section class="panel" id="timeline">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">04 / DAILY TOUCHPOINT</div>
+            <h2>每日对接</h2>
+            <p class="section-sub">客户、工厂、货代和内部动作都在一条时间线上。</p>
+          </div>
+          <div class="date-tabs" id="dateTabs" role="tablist" aria-label="选择日期"></div>
+        </div>
+        <div class="timeline" id="timelineList"></div>
+      </section>
+
+      <section class="panel" id="customers">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">05 / PIPELINE</div>
+            <h2>所有客户</h2>
+            <p class="section-sub">点开任意一行，看需求、最近动作和下一步。状态用词跟审批流一致。</p>
+          </div>
+        </div>
+        <div class="filters" role="search">
+          <label class="searchbox">
+            <span>搜</span>
+            <input id="searchInput" type="search" placeholder="名字、需求、关键词…" autocomplete="off">
+          </label>
+          <div class="seg" id="brandFilter" role="group" aria-label="按品牌筛选"></div>
+          <select id="stageFilter" aria-label="按阶段筛选"></select>
+          <button class="ghost-btn" id="resetFilters" type="button">清空</button>
+          <span class="filter-count" id="customerCount"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="customer-table">
+            <thead>
+              <tr>
+                <th>客户</th>
+                <th>要什么</th>
+                <th>阶段</th>
+                <th>最近联系</th>
+                <th>下一步</th>
+              </tr>
+            </thead>
+            <tbody id="customerRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="suppliers">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">06 / SUPPLY SIDE</div>
+            <h2>供应商盯盘</h2>
+            <p class="section-sub">今天真正动的是车吸。首饰和货代还在等回信。</p>
+          </div>
+          <div class="supplier-summary" id="supplierSummary"></div>
+        </div>
+        <div class="supplier-grid" id="supplierGrid"></div>
+        <p class="micro">公开版不含工厂底价、报价单原件和联系人方式；那部分在本地私有成本表。</p>
+      </section>
+
+      <section class="panel" id="reports">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">07 / REPORTS</div>
+            <h2>小报表</h2>
+            <p class="section-sub">只统计有记录的动作，不拿估算充数。</p>
+          </div>
+        </div>
+        <div class="report-grid">
+          <article class="report-card">
+            <div class="report-head"><h3>阶段分布</h3><span>共 <b id="funnelTotal"></b> 条</span></div>
+            <div class="funnel" id="funnel"></div>
+          </article>
+          <article class="report-card">
+            <div class="report-head"><h3>每天的对接触点</h3><span>有记录的</span></div>
+            <div class="day-bars" id="dayBars"></div>
+          </article>
+          <article class="report-card">
+            <div class="report-head"><h3>来源渠道</h3><span>主渠道 Top 6</span></div>
+            <div class="channel-bars" id="channelBars"></div>
+          </article>
+          <article class="report-card report-day">
+            <div class="report-head"><h3>今天的一句话</h3><span id="todayStamp"></span></div>
+            <p id="todayNote"></p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div>
+          <strong>Reconquista</strong> · 数据源：<a href="https://github.com/RuthlessCreature/reconquista" target="_blank" rel="noreferrer">RuthlessCreature/reconquista</a>
+          <br>更新时间 <span id="updatedAt"></span> · 改数据 → <code>node scripts/build.mjs</code> → <code>npx wrangler deploy</code>
+        </div>
+        <div class="footer-note">看板只做内部推进。报价、合同、收款由 George 决定。</div>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="leadDialog" class="lead-dialog" aria-labelledby="dialogName">
+    <div class="dialog-card">
+      <button class="dialog-close" id="dialogClose" aria-label="关闭客户详情" type="button">×</button>
+      <div id="dialogContent"></div>
+    </div>
+  </dialog>
+
+  <noscript>这个看板需要 JavaScript。数据文件在 public/data.json。</noscript>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

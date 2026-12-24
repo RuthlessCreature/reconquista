@@ -1,0 +1,422 @@
+[
+  {
+    "id": "a01",
+    "at": "2026-12-23T13:31:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "inbound",
+    "channel": "Facebook Messenger",
+    "title": "Jose 发来完整首饰 RFQ",
+    "detail": "316L + 18K PVD，三组款式，要 10/50/100 价，DDP 美国西岸；还问了收费、付款、首单保障和 QC 报告。"
+  },
+  {
+    "id": "a02",
+    "at": "2026-12-23T13:35:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "outbound",
+    "channel": "Facebook Messenger",
+    "title": "先回 Jose：不报猜的数",
+    "detail": "确认收到；问 exact designs、客户品牌包装/logo、目标落地价；没有报价。"
+  },
+  {
+    "id": "a03",
+    "at": "2026-12-23T13:43:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "2 家珠宝厂发 RFI",
+    "detail": "迈来、正贵。"
+  },
+  {
+    "id": "a04",
+    "at": "2026-12-23T14:08:00+08:00",
+    "lead_id": "lead-15",
+    "lead_name": "Rehan Fernando",
+    "kind": "outbound",
+    "channel": "Email",
+    "title": "给 Rehan 发深圳集货仓询价",
+    "detail": "问月量、存放天数、取货区域、点数/验货、包装和装箱单。"
+  },
+  {
+    "id": "a05",
+    "at": "2026-12-23T14:25:00+08:00",
+    "lead_id": "lead-23",
+    "lead_name": "Amit Kushwaha",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Amit",
+    "detail": "先问 active ingredient，以及有没有 FDA approval holder + 书面 private-label 授权。"
+  },
+  {
+    "id": "a06",
+    "at": "2026-12-23T14:29:00+08:00",
+    "lead_id": "lead-22",
+    "lead_name": "Yasmine Bach",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Yasmine Bach",
+    "detail": "说明我们是买方侧 sourcing/QC，不是工厂；问数量和目的地。"
+  },
+  {
+    "id": "a07",
+    "at": "2026-12-23T14:42:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Valentin",
+    "detail": "问 1 / 1+5 / 2+5 的配置、三个市场 DDP、证书、样品和定制。"
+  },
+  {
+    "id": "a08",
+    "at": "2026-12-23T14:47:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "DRC、Gussdo 发车吸 RFI",
+    "detail": "问 3 档/400ml、100/300/500 价格、证书、样品、DDP。"
+  },
+  {
+    "id": "a09",
+    "at": "2026-12-23T14:53:00+08:00",
+    "lead_id": "lead-25",
+    "lead_name": "Pacific Cyusa",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Pacific",
+    "detail": "留了网站与 WhatsApp，说明 sourcing/QC 范围。"
+  },
+  {
+    "id": "a10",
+    "at": "2026-12-23T14:57:00+08:00",
+    "lead_id": "lead-17",
+    "lead_name": "レッセル ResseL",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 ResseL",
+    "detail": "问品类和测试数量；提出比厂、安排样品/QC 和日本 DDP 海运。"
+  },
+  {
+    "id": "a11",
+    "at": "2026-12-23T15:00:00+08:00",
+    "lead_id": "lead-26",
+    "lead_name": "Mze_",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Mze_",
+    "detail": "问机械结构、目标价和首批数量；说明不是一家工厂。"
+  },
+  {
+    "id": "a13",
+    "at": "2026-12-23T15:00:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "DRC 首次回信：VC013",
+    "detail": "无刷 180W，2600mAh×3，2 档，180ml；500 内 ¥145 EXW；称有 UN38.3/MSDS/FCC/CE/ROHS。规格和买家要求对不上。"
+  },
+  {
+    "id": "a12",
+    "at": "2026-12-23T15:03:00+08:00",
+    "lead_id": "lead-27",
+    "lead_name": "Murat Haçikoğlu",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "公开评论 Murat",
+    "detail": "问土耳其城市和 7–10 天是否硬期限；提示要确认空运/现货。"
+  },
+  {
+    "id": "a14",
+    "at": "2026-12-23T15:14:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "4 家珠宝厂发 RFI",
+    "detail": "Yanluo、QiYu、Jusnova、Olivia。累计 7 家邮件已发。"
+  },
+  {
+    "id": "a15",
+    "at": "2026-12-23T15:20:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "追问 DRC 更接近的型号",
+    "detail": "指出 2 档/180ml 对不上，问 3 档/400ml、100/300/500 中性价、EXW、证书、DDP、样品。"
+  },
+  {
+    "id": "a16",
+    "at": "2026-12-23T15:24:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "outbound",
+    "channel": "Facebook comment",
+    "title": "告诉 Valentin 第一家厂没对上",
+    "detail": "公开评论补进度；问 3 power modes 是 3 档还是吸/吹/充气 3 功能，400ml 是否硬门槛。评论 23→24。"
+  },
+  {
+    "id": "a17",
+    "at": "2026-12-23T15:25:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "DRC 二回：3 档可改，145 元 EXW",
+    "detail": "称尘杯接近 400ml（滤芯外）；500 台内 145；不做 DDP；报告合作后给；样 200，3 天；大货 30–35 天。"
+  },
+  {
+    "id": "a18",
+    "at": "2026-12-23T15:27:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "义乌熠烁、余姚信亿邦发 RFI",
+    "detail": "两个浙江车吸厂，同一封 RFI。"
+  },
+  {
+    "id": "a19",
+    "at": "2026-12-23T15:31:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "追问 DRC 改动费、实测和 FOB",
+    "detail": "问 3 档怎么改、100/300/500 是否都 145、400ml 实测、样品阶段报告、FOB 港。"
+  },
+  {
+    "id": "a20",
+    "at": "2026-12-23T15:35:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "3 家锂电货代发 DDP 询价",
+    "detail": "STU、昱立、深圳得一；给预计 0.5kg/台，至美国与北欧。"
+  },
+  {
+    "id": "a21",
+    "at": "2026-12-23T15:39:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "outbound",
+    "channel": "Facebook Messenger",
+    "title": "给 Jose 发 check-in",
+    "detail": "重申在等工厂，问三个问题；界面显示 sent，但 thread 当时离线，送达未确认。"
+  },
+  {
+    "id": "a22",
+    "at": "2026-12-23T15:41:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "JMK Smart 发针对性 RFI",
+    "detail": "问真 3 档/400ml、样品、阶梯价、证书和 DDP。"
+  },
+  {
+    "id": "a23",
+    "at": "2026-12-23T15:56:00+08:00",
+    "lead_id": "lead-25",
+    "lead_name": "Pacific Cyusa",
+    "kind": "outbound",
+    "channel": "Facebook",
+    "title": "加 Pacific 好友；关注 ResseL；加 Murat 好友",
+    "detail": "补充联系动作；ResseL 没有 Add Friend，改 Follow。"
+  },
+  {
+    "id": "a24",
+    "at": "2026-12-23T16:00:00+08:00",
+    "lead_id": "",
+    "lead_name": "",
+    "kind": "internal",
+    "channel": "Workspace",
+    "title": "整理 16:00 战况快照",
+    "detail": "把热线、评论线、待办和明早动作压成一页。"
+  },
+  {
+    "id": "a25",
+    "at": "2026-12-24T10:08:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "Gussdo 回：VC016 不是她的，推 GV06/GV01",
+    "detail": "说 VC016 不是她家的，发来画册；自家 GV06/GV01 可以参考。"
+  },
+  {
+    "id": "a26",
+    "at": "2026-12-24T10:24:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "JMK Smart Zoe 回：H20 / Q808 / D02",
+    "detail": "现有 3 档款 120ml、80W；H20/Q808 规格书 2 档；价和样品等选型；可 DDP 美国、北欧 DAP。"
+  },
+  {
+    "id": "a27",
+    "at": "2026-12-24T11:04:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "Mfine 回：VC16 / VC28 / VC44B 报价表",
+    "detail": "3 个型号；VC16、VC44B 3 档、300ml；VC28 165ml/2 档；100/300/500 EXW 已报，OEM 1000，样约一周。"
+  },
+  {
+    "id": "a28",
+    "at": "2026-12-24T15:03:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "DRC 回：VC016 才是他们工厂的",
+    "detail": "发 VC016 实拍、画册、温升报告、铭牌和六视图；价格/规格/3 档证明还没给。"
+  },
+  {
+    "id": "a29",
+    "at": "2026-12-24T17:15:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "WeChat",
+    "title": "Gotone 的 James 加微信",
+    "detail": "加了好友，之后可走微信催 DDP。"
+  },
+  {
+    "id": "a30",
+    "at": "2026-12-24T18:29:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "WeChat",
+    "title": "Gotone James：hi boss. how are you?",
+    "detail": "微信打招呼；还没回（cua 微信输入没打通，先记待办）。"
+  },
+  {
+    "id": "a31",
+    "at": "2026-12-24T21:05:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "internal",
+    "channel": "Workspace",
+    "title": "读完三家车吸报价 + JMK 规格书",
+    "detail": "VC16/VC44B 300ml，D02 120ml/80W；没有一家同时做到 180W + 3 档 + 400ml。DDP 没回。"
+  },
+  {
+    "id": "a32",
+    "at": "2026-12-24T21:35:00+08:00",
+    "lead_id": "",
+    "lead_name": "",
+    "kind": "internal",
+    "channel": "Workspace",
+    "title": "搭建 Reconquista 看板 / 公共数据",
+    "detail": "把客户状态、活动、待办和供应商进展转成 JSON；Notion 不再作主记录。"
+  },
+  {
+    "id": "a33",
+    "at": "2026-12-24T21:40:00+08:00",
+    "lead_id": "",
+    "lead_name": "",
+    "kind": "system",
+    "channel": "Workspace",
+    "title": "Cloudflare CLI 登录过期",
+    "detail": "Edge 已到 Cloudflare 登录页；等 George 登录后才能部署 ai.fhkq.best。"
+  },
+  {
+    "id": "a34",
+    "at": "2026-12-24T22:45:00+08:00",
+    "lead_id": "",
+    "lead_name": "",
+    "kind": "system",
+    "channel": "Cloudflare",
+    "title": "看板上线：ai.fhkq.best",
+    "detail": "Wrangler deploy 成功，custom domain ai.fhkq.best 已绑定；GitHub repo 也已 push。看板有 27 客户、33 条活动、12 条待办（2 条标记完成）和 11 家供应商。"
+  },
+  {
+    "id": "a35",
+    "at": "2026-12-24T22:50:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "回 Mfine：确认滤芯含义 + 追样价",
+    "detail": "1+5 / 2+5 = 1 台或 2 台机器 + 5 个滤芯；报价单没看到样价，要 VC16/VC44B 的样价和样期；直接问 400ml 做不到就直说；要 3 档实拍和证书对应型号；更正联系方式。Gmail 已发送。"
+  },
+  {
+    "id": "a36",
+    "at": "2026-12-24T22:50:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "回 DRC：要 VC016 规格、价格和 3 档证明",
+    "detail": "确认 VC016 几档、容量、电池/重量/续航；100/300/500 EXW/FOB、样价样期；VC013 与 VC016 哪款更接近 3 档/400ml；要证书对应型号和 FOB 港。更正联系方式。Gmail 已发送。"
+  },
+  {
+    "id": "a37",
+    "at": "2026-12-24T22:50:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "回 JMK：D02 只有 120ml/80W，问有没有 180W/400ml",
+    "detail": "指出 H20、Q808 规格书是 2 档；D02 是 3 档但 80W、120ml。问有无更接近的型号；没有的话要 D02 样价、100/300/500 价、DDP 和报告。更正联系方式。Gmail 已发送。"
+  },
+  {
+    "id": "a38",
+    "at": "2026-12-24T22:50:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "回 Gussdo：请发 GV06/GV01 规格和价格",
+    "detail": "谢画册；VC016 已确认是德瑞成的。请发 GV06/GV01 的档位、容量、电池、重量、100/300/500 价、样价、交期、认证；容量做不到 400ml 就直说。更正联系方式。Gmail 已发送。"
+  },
+  {
+    "id": "a39",
+    "at": "2026-12-24T22:52:00+08:00",
+    "lead_id": "lead-24",
+    "lead_name": "Valentin / Val.Gav (PokketPro)",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "追 3 家货代 DDP：补了装箱数据",
+    "detail": "STU / 昱立 / 深圳得一：100 台=5 箱 90kg 0.37CBM；300 台=15 箱 270kg 1.10CBM；500 台=25 箱 450kg 1.83CBM。问空运/海运铁路 DDP 粗价、时效、锂电接不接、费用边界；提到得一的 James 微信加了。Gmail 已发送。"
+  },
+  {
+    "id": "a40",
+    "at": "2026-12-24T22:53:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "supplier",
+    "channel": "Email",
+    "title": "给 3 家低 MOQ 珠宝厂发 RFI",
+    "detail": "广州 Yazhiqi、深圳 HIH、东莞 MICCI（4 个邮箱，BCC）。要 10/50/100 每款价、MOQ、样价/样期、DDP 美国西岸、316L/PVD 证明；说清 10 件做不了就直说最低。Gmail 已发送。"
+  },
+  {
+    "id": "a41",
+    "at": "2026-12-24T22:54:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "internal",
+    "channel": "Workspace",
+    "title": "7 家珠宝厂 follow-up 没发出去",
+    "detail": "准备发 follow-up 时 CUA 报 USER_ACTIVE（用户刚在操作电脑），粘贴没有执行；没有重复试。等窗口空闲再补发。"
+  },
+  {
+    "id": "a42",
+    "at": "2026-12-24T23:05:00+08:00",
+    "lead_id": "lead-02",
+    "lead_name": "Jose Silva",
+    "kind": "system",
+    "channel": "Workspace",
+    "title": "重大事故：Jose 线供应商 RFI 带出客户品牌和目的地",
+    "detail": "审计 Sent 发现：12/23 发给 7 家珠宝厂的 RFI 里写了客户品牌和 DDP 目的地；12/24 22:54 发给 4 家低 MOQ 厂的同一版仍带有。已暂停 Jose 线全部外发，等 George 决定。没有客户邮箱/电话泄露。发 7 家 follow-up 时因 USER_ACTIVE 被拦住，没有发出；之后未再外发任何供应商邮件。"
+  }
+]

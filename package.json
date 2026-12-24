@@ -1,0 +1,11 @@
+{
+  "name": "reconquista",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Pomerol x StayChina customer growth dashboard and shared operating data",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "npm run build && npx wrangler deploy",
+    "dev": "npm run build && npx wrangler dev"
+  }
+}

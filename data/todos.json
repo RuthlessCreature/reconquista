@@ -1,0 +1,172 @@
+[
+  {
+    "id": "incident-leak",
+    "priority": "P0",
+    "owner": "George",
+    "title": "Jose 线：供应商 RFI 带出客户品牌和目的地",
+    "detail": "审计 Sent：12/23 的 7 家珠宝厂 + 12/24 22:54 的 4 家低 MOQ 厂，邮件里写了客户品牌和目的地。已暂停 Jose 线全部外发。待 George 决定：要不要给受影响邮箱发不提名字的保密/删除请求，以及是否告知客户。",
+    "due": "2026-12-24T23:10:00+08:00",
+    "status": "waiting",
+    "lead_id": "lead-02",
+    "tags": [
+      "客户信息",
+      "事故"
+    ]
+  },
+  {
+    "id": "cf-login",
+    "priority": "P0",
+    "owner": "George",
+    "title": "Cloudflare 命令行重新登录（token 过期）",
+    "detail": "已登录并授权。22:45 deployed 到 ai.fhkq.best，live 数据 27 客户 / 12 待办 / 33 活动。",
+    "due": "2026-12-24T21:45:00+08:00",
+    "status": "done",
+    "lead_id": null,
+    "tags": [
+      "阻塞上线"
+    ]
+  },
+  {
+    "id": "reply-mfine",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "回 Mfine：确认滤芯套装 + 追样价",
+    "detail": "1+5 / 2+5 指的是 1 台/2 台机器 + 5 个滤芯。报价表里没看到样价，要 VC16 和 VC44B 的样品价、交期；问 400ml、3 档和证书对应型号。（22:50 已回，Gmail 已发送）",
+    "due": "2026-12-25T09:30:00+08:00",
+    "status": "done",
+    "lead_id": "lead-24",
+    "tags": [
+      "车吸"
+    ]
+  },
+  {
+    "id": "reply-drc",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "回 DRC：VC016 规格/价格/3 档证明",
+    "detail": "确认 VC016 是不是 3 档、容量、电池、重量、100/300/500 价、样价、改动费、FOB 港；要报告对得上型号。（22:50 已回，Gmail 已发送）",
+    "due": "2026-12-25T09:30:00+08:00",
+    "status": "done",
+    "lead_id": "lead-24",
+    "tags": [
+      "车吸"
+    ]
+  },
+  {
+    "id": "reply-jmk",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "回 JMK：D02 不是 180W/400ml",
+    "detail": "D02 是 3 档但 80W、120ml；H20/Q808 规格书是 2 档。问有没有更接近 180W/400ml 的款；没有的话要 D02 样价、100/300/500 价和 DDP 费用。（22:50 已回，Gmail 已发送）",
+    "due": "2026-12-25T09:30:00+08:00",
+    "status": "done",
+    "lead_id": "lead-24",
+    "tags": [
+      "车吸"
+    ]
+  },
+  {
+    "id": "chase-forwarders",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "追 3 家货代 DDP 报价",
+    "detail": "12/23 15:35 已发，12/24 22:58 补了装箱数据再追（100台 90kg/0.37CBM、300台 270kg/1.10CBM、500台 450kg/1.83CBM）；Gmail 已发送。等回。",
+    "due": "2026-12-25T09:45:00+08:00",
+    "status": "open",
+    "lead_id": "lead-24",
+    "tags": [
+      "DDP"
+    ]
+  },
+  {
+    "id": "chase-jose-factories",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "Jose 线：暂停全部外发（事故处理中）",
+    "detail": "不要再追 7 家或低 MOQ 厂；等 George 对事故的处理决定。",
+    "due": "2026-12-25T09:30:00+08:00",
+    "status": "waiting",
+    "lead_id": "lead-02",
+    "tags": [
+      "首饰"
+    ]
+  },
+  {
+    "id": "valentin-decision-pack",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "凑齐 Valentin 决策包（报价 + 交易方案）",
+    "detail": "要同时看清：哪家规格真匹配、样价/样期、100/300/500 价、证书、DDP 到美国和北欧、我们的服务费/毛利。齐了才改“待决策”。现在不能发。",
+    "due": "2026-12-25T11:00:00+08:00",
+    "status": "open",
+    "lead_id": "lead-24",
+    "tags": [
+      "决策前置"
+    ]
+  },
+  {
+    "id": "fix-contact-identity",
+    "priority": "P1",
+    "owner": "Yusuf",
+    "title": "对外联系方式统一：别再把两个号混了",
+    "detail": "已写入 data/meta.json、README、AGENTS；22:50 四封回信里也已更正联系人。旧公开评论不追改。",
+    "due": "2026-12-24T21:45:00+08:00",
+    "status": "done",
+    "lead_id": null,
+    "tags": [
+      "品牌"
+    ]
+  },
+  {
+    "id": "chase-rehan",
+    "priority": "P2",
+    "owner": "Yusuf",
+    "title": "追 Rehan：深圳集货仓",
+    "detail": "14:08 的邮件没回。发一次短 follow-up；微信 [wechat-id] 也试。先核库容和收费，任何报价前别承诺。",
+    "due": "2026-12-25T09:45:00+08:00",
+    "status": "open",
+    "lead_id": "lead-15",
+    "tags": [
+      "集货仓"
+    ]
+  },
+  {
+    "id": "review-wechat",
+    "priority": "P2",
+    "owner": "Yusuf",
+    "title": "微信再查：Vincy 的证书、波美猴/海拓",
+    "detail": "只看到预览“这些是我们的证书”；Vincy 身份和证书内容待核。Gotone 的 James 已加好友；东航/海拓？都可待查。",
+    "due": "2026-12-25T10:00:00+08:00",
+    "status": "open",
+    "lead_id": null,
+    "tags": [
+      "微信"
+    ]
+  },
+  {
+    "id": "friend-requests",
+    "priority": "P2",
+    "owner": "Yusuf",
+    "title": "看好友是否通过；没通过别重复加",
+    "detail": "Pacific、Murat、Yasmine Bach、Mursalin 等请求已发。通过后先问需求，不要一上来发价。",
+    "due": "2026-12-25T12:00:00+08:00",
+    "status": "open",
+    "lead_id": null,
+    "tags": [
+      "跟进"
+    ]
+  },
+  {
+    "id": "rebuild-and-push",
+    "priority": "P2",
+    "owner": "Yusuf",
+    "title": "把看板 + 数据 commit 到公共 repo",
+    "detail": "已 commit 并 push 到 public repo；v1 已 deploy。",
+    "due": "2026-12-24T22:00:00+08:00",
+    "status": "done",
+    "lead_id": null,
+    "tags": [
+      "看板"
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "drc",
+    "category": "车吸",
+    "name": "东莞德瑞成 / DRC",
+    "contact": "贺伟",
+    "channel": "Email / 微信",
+    "status": "已回 · 待补",
+    "update": "12/24 15:03 说 VC016 是他们工厂的，发了实拍/画册/温升/铭牌/六视图；此前 VC013 报 145 EXW、3 档可改、称近 400ml。价格和证明未齐。",
+    "next": "追 VC016 规格/价格/3 档证明"
+  },
+  {
+    "id": "gussdo",
+    "category": "车吸",
+    "name": "南京古斯德 / Gussdo",
+    "contact": "Amy",
+    "channel": "Email",
+    "status": "已回 · 不匹配",
+    "update": "12/24 10:08 说 VC016 不是她家的，推荐 GV06 / GV01，发画册。",
+    "next": "看画册是否值得报价"
+  },
+  {
+    "id": "mfine",
+    "category": "车吸",
+    "name": "深圳/惠州 Mfine",
+    "contact": "Erica Shuai / Emma Tan",
+    "channel": "Email",
+    "status": "已回 · 已报价",
+    "update": "12/24 11:04 推荐 VC16 / VC28 / VC44B；VC16、VC44B 3 档 300ml；100/300/500 EXW/FOB 已报；OEM 1000。",
+    "next": "要样价和 400ml/3档确认"
+  },
+  {
+    "id": "jmk",
+    "category": "车吸",
+    "name": "深圳慧之臻 / JMK Smart",
+    "contact": "Zoe Liao",
+    "channel": "Email",
+    "status": "已回 · 待选型",
+    "update": "12/24 10:24 推荐 H20/Q808/D02；3 档款 120ml、80W；价和样价等选型；可 DDP 美国、北欧 DAP。",
+    "next": "问 180W/400ml 有没有；要 D02 样价"
+  },
+  {
+    "id": "yiwu",
+    "category": "车吸",
+    "name": "义乌熠烁",
+    "contact": "",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "12/23 15:27 发 RFI。",
+    "next": "12/25 早追"
+  },
+  {
+    "id": "yuyao",
+    "category": "车吸",
+    "name": "余姚信亿邦",
+    "contact": "",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "12/23 15:27 发 RFI。",
+    "next": "12/25 早追"
+  },
+  {
+    "id": "stu",
+    "category": "货代",
+    "name": "STU Supply Chain",
+    "contact": "sales",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "12/23 15:35 发 DDP 粗询价。 22:58 补装箱数据再追。",
+    "next": "12/25 早追"
+  },
+  {
+    "id": "yuli",
+    "category": "货代",
+    "name": "昱立国际物流",
+    "contact": "",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "12/23 15:35 发 DDP 粗询价。 22:58 补装箱数据再追。",
+    "next": "12/25 早追"
+  },
+  {
+    "id": "gotone",
+    "category": "货代",
+    "name": "深圳得一 / Gotone",
+    "contact": "James",
+    "channel": "Email / 微信",
+    "status": "微信已加",
+    "update": "12/24 17:15 加好友，18:29 说 hi；邮件没回；微信输入当时没打通。 22:58 补装箱数据再追。",
+    "next": "微信/邮件回 James 要 DDP"
+  },
+  {
+    "id": "jewelry",
+    "category": "首饰",
+    "name": "7 家珠宝厂（迈来/正贵/欧米/Yanluo/QiYu/Jusnova/Olivia）",
+    "contact": "",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "12/23 发了 316L + 18K PVD 的 10/50/100 + DDP 询价。",
+    "next": "12/25 09:30 追"
+  },
+  {
+    "id": "lowmoq-sent",
+    "category": "首饰",
+    "name": "Yazhiqi / HIH / MICCI",
+    "contact": "",
+    "channel": "Email",
+    "status": "已发 · 没回",
+    "update": "22:59 已发低 MOQ RFI（4 个邮箱）。",
+    "next": "等回；10 件档要书面确认"
+  }
+]
