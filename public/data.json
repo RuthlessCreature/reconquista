@@ -3,7 +3,7 @@
   "subtitle": "Pomerol × StayChina · 客户增长指挥台",
   "owner": "Yusuf",
   "decision_owner": "George",
-  "as_of": "2026-12-24T23:10:00+08:00",
+  "as_of": "2026-12-24T23:14:00+08:00",
   "source": "https://github.com/RuthlessCreature/reconquista",
   "repo_visibility": "public",
   "contact_rule": "StayChina 的业务联系人是 Nicole 13923387986；其他业务都是 Yusuf 13242694270。别把两个号码混用。",
@@ -967,6 +967,16 @@
       "channel": "Email",
       "title": "审计发现：昱立 12/23 19:25 回过 DDP",
       "detail": "昱立小杨说要先给产品图片和 UN38.3 / MSDS / 危包证 / 运输鉴定报告，才好确定报价。另一封 16:18 的 Sales Department 是转发 FYI（Yeesha/Allen），不是报价。我们 22:52 又追了一封补装箱数据，没带任何客户名；Jose 线停，车吸不涉及客户身份泄露。"
+    },
+    {
+      "id": "a45",
+      "at": "2026-12-24T23:14:00+08:00",
+      "lead_id": "lead-24",
+      "lead_name": "Valentin / Val.Gav (PokketPro)",
+      "kind": "supplier",
+      "channel": "Web research",
+      "title": "VC016 公开检索：像 100000RPM 除尘器，不像 400ml 车吸",
+      "detail": "DRC 的 VC016 六视图是 119×173.5×61mm 枪形机。公开同名 VC016 listing 多为 3 档、100000RPM 压缩空气除尘/吸尘/充气泵、6000mAh、68W 级；没看到 400ml 尘杯。DRC 还没给 VC016 规格和价格。不能按 400ml 已核来报；等 DRC 书面参数/实测。"
     }
   ],
   "todos": [
@@ -1274,10 +1284,10 @@
     },
     {
       "date": "2026-12-24",
-      "total": 20,
+      "total": 21,
       "inbound": 0,
       "outbound": 0,
-      "supplier": 14,
+      "supplier": 15,
       "internal": 3
     }
   ],
@@ -1324,9 +1334,9 @@
       "P1": 3,
       "P2": 3
     },
-    "todaysActivities": 20,
+    "todaysActivities": 21,
     "supplierCount": 12,
     "supplierReplied": 6
   },
-  "generatedAt": "2026-12-24T15:09:23.716Z"
+  "generatedAt": "2026-12-24T15:17:43.970Z"
 }
